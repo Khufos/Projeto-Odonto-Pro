@@ -11,7 +11,6 @@ import {
 } from "@/components/ui/sheet"
 import { Button } from "@/components/ui/button"
 import { LogIn, Menu, SquareMenu } from "lucide-react";
-import { Session } from "inspector/promises";
 export default function Header() {
 
 const session = true;
@@ -55,7 +54,7 @@ const [isOpen, setIsOpen] = useState(false);
   return (
     <>
 
-      <header className="fixed top-0 right-0 left-0 z-[999] py-4 px-6 bg-blue-200">
+      <header className="fixed top-0 right-0 left-0 z-[999] py-4 px-6 bg-white">
          <div className="container mx-auto flex items-center justify-between">
         <Link
           href="/"
