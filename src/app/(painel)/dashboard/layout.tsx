@@ -1,12 +1,18 @@
 // Criei este layout dentro do dashboard para que a sidebar seja compartilhada de forma global entre as páginas
 
-export default function DashboardLayout({children,}: {children: React.ReactNode}) {
+import { SidebarDashBoard } from "./_components/sidebar";
 
-    return(
+
+
+export default function DashboardLayout({ children, }: { children: React.ReactNode }) {
+
+    return (
         <>
-    
-        {children}
+            <SidebarDashBoard>
+                {children}
+            </SidebarDashBoard>
         </>
+
     )
 
 }
