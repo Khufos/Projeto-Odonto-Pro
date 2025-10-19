@@ -1,5 +1,6 @@
-import {  PrismaClient } from '@prisma/client';
+// import {  PrismaClient } from '@prisma/client'; // foi usado esse import antes do migrate
 
+import {  PrismaClient } from '../generated/prisma/client';
 let prisma: PrismaClient
 
 if(process.env.NODE_ENV === 'production'){
