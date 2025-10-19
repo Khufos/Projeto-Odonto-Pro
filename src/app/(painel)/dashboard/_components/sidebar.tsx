@@ -115,7 +115,7 @@ export function SidebarDashBoard({ children }: { children: React.ReactNode }) {
     );
 
 
-    interface SidebarLinkProps {
+    interface SidebarLinkProps { 
         href: string;
         icon: React.ReactNode,
         label: string;
