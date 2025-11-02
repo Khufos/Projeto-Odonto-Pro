@@ -8,7 +8,7 @@ export default async function Dashboard(){
     if(!session){
         redirect("/")
     }
-    // console.log(session?.user?.)
+    
 
     return(
         <div>

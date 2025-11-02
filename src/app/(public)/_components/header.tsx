@@ -17,7 +17,7 @@ import { handleRegister } from  '../_actions/login';
 export default function Header() {
 const { data:session, status} = useSession();
 
-console.log(session?.user?.);
+// console.log(session?.user?.);
 // console.log(status);
 
 // const session = null;
