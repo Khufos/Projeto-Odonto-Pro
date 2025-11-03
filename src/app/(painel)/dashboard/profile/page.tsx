@@ -1,7 +1,7 @@
 import  getSession  from "@/lib/getSession"
 import { redirect } from 'next/navigation';
 import getUserdata from "./data-access/get-info-user";
-
+import { ProfileContext } from "./_components/profile";
 export default async function Profile(){
 
     // DAL DATE ACESS LAYER
@@ -14,7 +14,7 @@ export default async function Profile(){
     console.log("aasdsadsadsa",user)
     return(
         <section>
-            <p>Página profile</p>
+            <ProfileContext/>
         </section>
     )
 }
